@@ -1,0 +1,11 @@
+---
+description: Do not change the site header unless the user explicitly asks
+alwaysApply: true
+---
+
+# Stable header
+
+The primary site header is the `<nav>` block (logo, `.nav-links`, `.nav-socials`) and its related CSS. Treat it as **finalized**.
+
+- Do **not** edit header HTML, layout, spacing, or nav styles unless the user **explicitly** requests a header change.
+- If other work might affect the header (e.g. global CSS), avoid touching nav/header selectors and preserve current behavior.
